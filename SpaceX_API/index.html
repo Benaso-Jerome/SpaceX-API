@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpaceX API - Launch Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="header-content">
+            <h1>🚀 SpaceX Launch Explorer</h1>
+            <button id="darkModeToggle" class="dark-mode-btn" aria-label="Toggle dark mode">🌙</button>
+        </div>
+    </header>
+
+
+    <main class="container">
+
+        <section class="controls-section">
+            <div class="search-container">
+                <input type="text" id="searchInput" class="search-input"
+                    placeholder="Search launches, rockets, or ships..." aria-label="Search input">
+                <button id="searchBtn" class="btn btn-primary">Search</button>
+            </div>
+
+
+            <div class="filter-buttons">
+                <button class="btn btn-filter" data-filter="upcoming">Upcoming Launches</button>
+                <button class="btn btn-filter" data-filter="past">Past Launches</button>
+                <button class="btn btn-filter" data-filter="rockets">Rockets</button>
+                <button class="btn btn-filter" data-filter="ships">Ships</button>
+            </div>
+        </section>
+
+        <div id="loadingIndicator" class="loading hidden">
+            <div class="spinner"></div>
+            <p>Loading...</p>
+        </div>
+
+
+        <div id="errorContainer" class="error-container hidden"></div>
+
+
+        <div id="resultsContainer" class="results-container">
+            <div class="welcome-message">
+                <h2>Welcome to SpaceX Launch Explorer</h2>
+                <p>Select a category above or search for launches, rockets, or ships to get started!</p>
+            </div>
+        </div>
+    </main>
+
+
+    <footer>
+        <p>Data provided by <a href="https://github.com/r-spacex/SpaceX-API" target="_blank"
+                rel="noopener noreferrer">SpaceX API</a></p>
+    </footer>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
